@@ -94,49 +94,10 @@
 
 ## 🖥 Скриншоты · Screenshots
 
-**Приветствие клиента и AI-чат:**
-
-![Start and chat](screenshots/3.jpg)
-
-**Чат активен — текст и голос:**
-
-![Chat active](screenshots/5.jpg)
-
-**Блокнот:**
-
-![Notebook](screenshots/6.jpg)
-
-**Менеджер паролей — мастер-ключ:**
-
-![Passwords](screenshots/2.jpg)
-
-**Напоминания и записи:**
-
-![Reminders](screenshots/7.jpg)
-
-**Шаги заявки — настройка вопросов:**
-
-![Application steps](screenshots/12.jpg)
-
-**Настройки — главное меню:**
-
-![Settings](screenshots/9.jpg)
-
-**Настройки текстов и времени уведомлений:**
-
-![Text settings](screenshots/4.jpg)
-
-**Выбор AI-модели:**
-
-![AI model](screenshots/11.jpg)
-
-**Интеграции — Gmail и Calendar:**
-
-![Integrations](screenshots/10.jpg)
-
-**Управление пользователями:**
-
-![Users](screenshots/8.jpg)
+<img src="screenshots/1.jpg" width="200"/> <img src="screenshots/2.jpg" width="200"/> <img src="screenshots/3.jpg" width="200"/>
+<img src="screenshots/4.jpg" width="200"/> <img src="screenshots/5.jpg" width="200"/> <img src="screenshots/6.jpg" width="200"/>
+<img src="screenshots/7.jpg" width="200"/> <img src="screenshots/8.jpg" width="200"/> <img src="screenshots/9.jpg" width="200"/>
+<img src="screenshots/10.jpg" width="200"/> <img src="screenshots/11.jpg" width="200"/>
 
 ---
 
